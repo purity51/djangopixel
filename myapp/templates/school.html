@@ -1,0 +1,210 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pixel School | Computer Languages</title>
+    <link rel="stylesheet" href="{% static 'css/styles.css' %}">
+</head>
+<body>
+    <header class="site-header">
+        <div class="brand">
+            <a href="{% url 'payments:index' %}home.html">Pixel School</a>
+        </div>
+        <nav>
+            <a href="{% url 'payments:index' %} home.html">Home</a>
+            <a href="{% url 'payments:school' %} courses.html" class="active">Courses</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h1>Welcome to Pixel School</h1>
+            <p>We teach the most in-demand computer languages with hands-on lessons, expert guidance, and real coding practice.</p>
+            <a class="button" href="#courses">Explore Courses</a>
+        </section>
+
+        <section class="quick-links">
+            <h2>Learn and Navigate</h2>
+            <div class="link-list">
+                <a class="button" href="#courses">View Courses</a>
+                <a class="button" href="#signup-form">Register Now</a>
+                <a class="button" href="#features">Why Pixel School</a>
+            </div>
+        </section>
+
+        <section id="courses" class="courses">
+            <h2>Programming Languages We Teach</h2>
+            <div class="course-grid">
+                <article class="course-card">
+                    <h3>Python</h3>
+                    <p>Build apps, automate tasks, and explore data science with beginner-friendly Python lessons.</p>
+                    <ul>
+                        <li>Variables, loops, and functions</li>
+                        <li>Data collections and file handling</li>
+                        <li>Web scraping and automation</li>
+                    </ul>
+                    <a class="card-link" href="https://www.w3schools.com/python/">visit our python tutorials</a>
+                </article>
+                <article class="course-card">
+                    <h3>JavaScript</h3>
+                    <p>Create interactive web pages, dynamic user interfaces, and full-stack applications.</p>
+                    
+                    <ul>
+                        <li>DOM manipulation</li>
+                        <li>Event-driven programming</li>
+                        <li>APIs and async workflows</li>
+                    </ul>
+                    <a
+                     href="https://www.w3schools.com/js/">visit our javascript tutorial</a>
+                </article>
+                <article class="course-card">
+                    <h3>HTML & CSS</h3>
+                    <p>Learn the foundation of every website: structure, styling, and responsive design.</p>
+                    <ul>
+                        <li>Semantic HTML</li>
+                        <li>Layouts and flexbox</li>
+                        <li>Responsive design best practices</li>
+                    </ul>
+                    
+                    <a class="card-link" href="https://www.w3schools.com/HTML/">Visit our HTML/CSS tutorials</a>
+                </article>
+                <article class="course-card">
+                    <h3>Java & C++</h3>
+                    <p>Advance into object-oriented programming and prepare for software engineering careers.</p>
+                    <ul>
+                        <li>Classes and inheritance</li>
+                        <li>Data structures and algorithms</li>
+                        <li>Build command-line applications</li>
+                    </ul>
+                    <a href="https://www.w3schools.com/java/">Visit our java tutorials</a>
+                    
+                </article>
+        
+        </section>
+
+        <section id="features" class="features">
+            <h2>Why Study with Us?</h2>
+            <ul>
+                <li>Small class sizes with personal support</li>
+                <li>Project-based learning and portfolio work</li>
+                <li>Experienced instructors and practical training</li>
+                <li>Flexible online and classroom options</li>
+            </ul>
+        </section>
+
+        <section id="signup-form" class="signup-form">
+            <h2>Student Registration</h2>
+            <p>Enter your details below and choose the course you want to study.</p>
+            <form id="registration-form" action="#" method="post">
+                <div class="form-row">
+                    <label for="student-name">Full Name</label>
+                    <input type="text" id="student-name" name="student-name" placeholder="John Doe" required>
+                </div>
+                <div class="form-row">
+                    <label for="student-email">Email Address</label>
+                    <input type="email" id="student-email" name="student-email" placeholder="you@example.com" required>
+                </div>
+                <div class="form-row">
+                    <label for="student-phone">Phone Number</label>
+                    <input type="tel" id="student-phone" name="student-phone" placeholder="+123 456 7890">
+                </div>
+                <div class="form-row">
+                    <label for="preferred-course">Preferred Course</label>
+                    <select id="preferred-course" name="preferred-course" required>
+                        <option value="">Select a course</option>
+                        <option value="python">Python</option>
+                        <option value="javascript">JavaScript</option>
+                        <option value="html-css">HTML & CSS</option>
+                        <option value="java-cpp">Java & C++</option>
+                    </select>
+                </div>
+                <div class="form-row">
+                    <label for="student-message">Tell Us More</label>
+                    <textarea id="student-message" name="student-message" rows="5" placeholder="Why do you want to learn coding?"></textarea>
+                </div>
+                <button class="button" type="submit">Submit Registration</button>
+            </form>
+            <div id="thank-you" class="thank-you hidden">
+                <h3>Registration complete!</h3>
+                <p>Thank you for signing up with Pixel School. Our enrollment team will contact you within 24 hours by email.</p>
+                <p>Next steps:</p>
+                <ul>
+                    <li>Check your inbox for a welcome email.</li>
+                    <li>Review the course syllabus and start materials.</li>
+                    <li>Connect with your instructor for orientation.</li>
+                </ul>
+                <p>If you want, you can still explore our course offerings or contact us for help.</p>
+            </div>
+        </section>
+<section style="padding: 20px; background: #f0fff0; margin: 20px;">
+  <h2>Pay Course Fee via M-Pesa</h2>
+  <p>Enter your Safaricom number to receive STK push on your phone:</p>
+  <input type="text" id="mpesa-phone" placeholder="e.g. 0712345678" style="padding: 8px; width: 80%; margin-bottom: 10px; display: block;">
+  <input type="number" id="mpesa-amount" value="5000" style="padding: 8px; width: 80%; margin-bottom: 10px; display: block;">
+  <button onclick="payWithMpesa()" style="background: green; color: white; padding: 10px 20px; border: none; border-radius: 5px; cursor: pointer;">Pay with M-Pesa 💚</button>
+  <p id="mpesa-status" style="margin-top: 10px; font-weight: bold; color: green;"></p>
+</section>
+<script>
+function getCookie(name) {
+  let cookieValue = null;
+  if (document.cookie && document.cookie !== '') {
+    const cookies = document.cookie.split(';');
+    for (let cookie of cookies) {
+      cookie = cookie.trim();
+      if (cookie.startsWith(name + '=')) {
+        cookieValue = decodeURIComponent(cookie.slice(name.length + 1));
+        break;
+      }
+    }
+  }
+  return cookieValue;
+}
+
+function payWithMpesa() {
+  const phone = document.getElementById('mpesa-phone').value;
+  const amount = document.getElementById('mpesa-amount').value;
+  document.getElementById('mpesa-status').innerText = 'Processing...';
+  fetch('/initiate/', {
+    method: 'POST',
+    headers: {
+      'Content-Type': 'application/json',
+      'X-CSRFToken': getCookie('csrftoken')
+    },
+    body: JSON.stringify({phone_number: phone, amount: amount, account_reference: 'PixelSchool'})
+  })
+  .then(r => r.json())
+  .then(data => {
+    document.getElementById('mpesa-status').innerText = '✅ STK Push sent! Check your phone.';
+  })
+  .catch(err => {
+    document.getElementById('mpesa-status').innerText = '❌ Error. Try again.';
+  });
+}
+</script>
+
+    </main>
+
+        <section class="callout">
+            <h2>Start your programming journey today</h2>
+            <p>Whether you want to build websites, create games, or launch a developer career, our school gives you the skills and confidence to succeed.</p>
+            <a class="button" href="contact.html">Get in Touch</a>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>© 2026 Pixel School — Teaching computer languages for all levels.</p>
+        <p class="footer-contact">Contact: +254 700 123 456 | info@pixelschool.co.ke</p>
+    </footer>
+
+    <script>
+        document.getElementById('registration-form').addEventListener('submit', function(event) {
+            event.preventDefault();
+            document.getElementById('registration-form').classList.add('hidden');
+            document.getElementById('thank-you').classList.remove('hidden');
+            window.location.hash = 'thank-you';
+        });
+    </script>
+</body>
+</html>

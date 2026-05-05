@@ -1,0 +1,69 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pixel School Contact</title>
+    <link rel="stylesheet" href="{% static 'css/styles.css' %}">
+</head>
+<body>
+    <header class="site-header">
+        <div class="brand">
+            <a href="{% url 'payments:index' %}">Pixel School</a>
+        </div>
+        <nav>
+            <a href="{% url 'payments:index' %}">Home</a>
+            <a href="{% url 'payments:school' %}">Courses</a>
+            <a href="{% url 'payments:index' %}" >Contact</a>
+        </nav>
+    </header>
+
+    <main>
+                    <section class="hero">
+
+        </div>
+        <nav>
+            <a href="{% url 'payments:index' %}">Home</a>
+            <a href="{% url 'payments:school' %}">Courses</a>
+            
+    
+            <a href="{% url 'payments:index' %}">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+.html" class="active">Contact</a>
+        </nav>
+    </header>
+
+    <main class="contact-page">
+        <section class="hero">
+            <h1>Contact Pixel School</h1>
+            <p>Have a question? We are happy to help you choose the best programming path.</p>
+        </section>
+
+        <section class="contact-details">
+            <h2>Reach Us</h2>
+            <p>You can contact our admissions team using any of the following options.</p>
+            <ul>
+                <li><strong>Phone:</strong> +254 700 123 456</li>
+                <li><strong>Email:</strong> <a href="mailto:info@pixelschool.co.ke">info@pixelschool.co.ke</a></li>
+                <li><strong>Address:</strong> 123 Tech Avenue, Nairobi, Kenya</li>
+                <li><strong>Office Hours:</strong> Monday to Friday, 8:00 AM – 5:00 PM</li>
+            </ul>
+        </section>
+
+        <section class="contact-card">
+            <h2>Need immediate help?</h2>
+            <p>Fill in the quick message form on our registration page, or send us an email and we will respond within one business day.</p>
+            <a class="button" href="{% url 'payments:school' %}">Start Registration</a>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>© 2026 Pixel School — Reach out to begin your coding journey.</p>
+        <p class="footer-contact">Contact: +254 700 123 456 | info@pixelschool.co.ke</p>
+    </footer>
+</body>
+</html>
